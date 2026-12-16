@@ -1,0 +1,5 @@
+Copyright © 2026 李中天 (Li Zhongtian). All rights reserved.
+
+本仓库和发布页的字体及随附材料由李中天公开提供浏览和下载。其余权利保留。修改、再分发、嵌入、商业使用及其他超出浏览和下载范围的使用，须另行取得权利人许可。适用法律和 GitHub 服务条款规定的权利依其规定。
+
+Li Zhongtian makes the font and accompanying materials in this repository and its releases available for public viewing and downloading. All other rights are reserved. Modification, redistribution, embedding, commercial use, and other uses beyond viewing and downloading require separate permission from the rights holder. Rights under applicable law and the GitHub Terms of Service apply.
